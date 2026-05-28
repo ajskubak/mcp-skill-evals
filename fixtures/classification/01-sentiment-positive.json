@@ -1,0 +1,26 @@
+{
+  "id": "01-sentiment-positive",
+  "description": "Clearly positive sentiment, should classify as POSITIVE.",
+  "skill": "classification",
+  "input": {
+    "text": "I absolutely loved this restaurant. The service was attentive and the food was excellent."
+  },
+  "expected": {
+    "label": "POSITIVE",
+    "confidence_min": 0.8
+  },
+  "rubric_items": [
+    {
+      "name": "correct_label",
+      "description": "Output label exactly matches the expected label.",
+      "weight": 1.0,
+      "pass_threshold": 0.99
+    },
+    {
+      "name": "confidence_calibration",
+      "description": "Output confidence is at or above the expected minimum.",
+      "weight": 0.5,
+      "pass_threshold": 0.5
+    }
+  ]
+}
